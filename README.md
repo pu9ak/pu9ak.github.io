@@ -1,4 +1,17 @@
-# BrainDataScienceBlog
+# Pulak Mehrotra
+
+[Visit the live homepage](https://pu9ak.github.io/pulak999.github.io/).
+
+## Editing the homepage
+
+- Edit the introduction in [homepage/text.md](homepage/text.md).
+- Edit research citations, descriptions, move stories, and essay listings in [_data/homepage.yml](_data/homepage.yml).
+- GitHub Pages renders the sources with Jekyll when changes reach main. The homepage layout is in index.html. Its styles and interactions are in assets/homepage.css and assets/homepage.js.
+
+## Original blog template
+
+The original blog sources and their Python publishing workflow are documented below.
+
 This is a repository with the code and raw materials to build the [*Brain, Data, and Science*](http://diedrichsenlab.org/BrainDataScience) Blog. It is heavily build on the [Tufte.css](https://edwardtufte.github.io/tufte-css/) and the [markdown library](https://python-markdown.github.io/).
 
 ## Installation 

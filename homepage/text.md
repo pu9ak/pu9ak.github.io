@@ -1,0 +1,1 @@
+I work on systems for machine learning at Columbia. I came to systems through linear algebra and signal processing, first in load forecasting and then in wireless networks. These days I’m measuring what happens to a frame on a Jetson Thor when two other models want the GPU.
