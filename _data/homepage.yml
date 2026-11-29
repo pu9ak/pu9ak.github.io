@@ -1,26 +1,44 @@
-note: "Latency starts when the frame arrives. Time spent waiting for the GPU counts toward its deadline."
-ms_description: "I study how sharing a GPU changes whether an inference request finishes before its deadline."
-fence_description: "Fence inserts checks into compiled GPU kernels so a faulty kernel can be stopped while other programs keep running."
-columbia_move: "Our radio simulation kept falling behind real time. Tracking down those delays drew me into systems. At Columbia, I study deadlines on shared GPUs."
-ug_description: "I built a cellular digital twin to reproduce the radio conditions a 5G application encounters on a real network."
-ucsd_move: "I finished my coursework in three years so I could spend my last year building a cellular digital twin at UC San Diego."
-patent_description: "Application details forthcoming."
-poster_description: "We used readings from a shared power meter to estimate individual appliance demand and forecast the next load."
-essay_one_description: "I want to know when it pays to put the draft model on a second GPU. How many tokens does it need to get right to cover the trip?"
-essay_two_description: "Two neighbors kept a shared GPU busy. Every one of my twelve frames missed its three-second deadline. What would it take to promise an answer on time?"
-essay_three_description: "I’d like to follow one request from the serving queue down to the GPU and see where its deadline gets lost."
-essay_one: "scaling speculative decoding is a distributed systems problem"
-essay_two: "interference as a repression to bounding latency"
-essay_three: "scheduling should ripple through the stack"
-ms_title: "Latency-Bound Inference for Physical AI"
-fence_title: "Fence: Safe Dynamic Spatial Sharing for GPUs"
-ug_title: "Towards Cellular Digital Twins"
-poster_title: "Energy Disaggregation and Short-Term Load Forecasting Using The Viterbi Algorithm and DNNs"
-ms_authors: "Pulak Mehrotra. "
-ms_venue: ". M.S. thesis, Columbia University. Work in progress."
-fence_authors: "Pulak Mehrotra (shared first author). "
-fence_venue: ". Submitted to ASPLOS ’27."
-ug_authors: "Pulak Mehrotra. "
-ug_venue: ". Undergraduate thesis, BITS Pilani. Research conducted at UC San Diego, 2025."
-poster_authors: "Pulak Mehrotra, R. Harish, and Sandeep Joshi. "
-poster_venue: ". Poster, AI Impact Workshop, IIT Bombay, 2023."
+transitions:
+  ucsd_to_columbia: "The most interesting thing about my thesis was how heinous the system's performance was. At Columbia, I decided to go deeper into systems as a whole."
+  bits_to_ucsd: "I finished my coursework in three years so I could spend my last year doing research at UC San Diego."
+
+research:
+  ms_thesis:
+    title: "Latency-Bound Inference for Physical AI"
+    authors: "Pulak Mehrotra. "
+    venue: ". M.S. thesis, Columbia University. Work in progress."
+    description: "I study how sharing a GPU changes whether an inference request finishes before its deadline."
+
+  fence:
+    title: "Fence: Safe Dynamic Spatial Sharing for GPUs"
+    authors: "Pulak Mehrotra (shared first author). "
+    venue: ". Submitted to ASPLOS ’27."
+    description: "Fence inserts checks into compiled GPU kernels so a faulty kernel can be stopped while other programs keep running."
+
+  undergraduate_thesis:
+    title: "Towards Cellular Digital Twins"
+    authors: "Pulak Mehrotra. "
+    venue: ". Undergraduate thesis, BITS Pilani. Research conducted at UC San Diego, 2025."
+    description: "I built a cellular digital twin to reproduce the radio conditions a 5G application encounters on a real network."
+
+  patent:
+    description: "Application details forthcoming."
+
+  poster:
+    title: "Energy Disaggregation and Short-Term Load Forecasting Using The Viterbi Algorithm and DNNs"
+    authors: "Pulak Mehrotra, R. Harish, and Sandeep Joshi. "
+    venue: ". Poster, AI Impact Workshop, IIT Bombay, 2023."
+    description: "We used readings from a shared power meter to estimate individual appliance demand and forecast the next load."
+
+essays:
+  speculative_decoding:
+    title: "scaling speculative decoding is a distributed systems problem"
+    description: "I want to know when it pays to put the draft model on a second GPU. How many tokens does it need to get right to cover the trip?"
+
+  interference:
+    title: "interference as a repression to bounding latency"
+    description: "Two neighbors kept a shared GPU busy. Every one of my twelve frames missed its three-second deadline. What would it take to promise an answer on time?"
+
+  scheduling:
+    title: "scheduling should ripple through the stack"
+    description: "I’d like to follow one request from the serving queue down to the GPU and see where its deadline gets lost."

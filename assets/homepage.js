@@ -21,4 +21,3 @@ for (const button of document.querySelectorAll('.copy')) {
     }
   };
 }
-const mobile=matchMedia('(max-width:650px)');function place(){if(mobile.matches)toggle.closest('p').after(note);else document.querySelector('main').append(note)}place();mobile.addEventListener('change',place);toggle.onclick=()=>{note.hidden=!note.hidden;toggle.setAttribute('aria-expanded',String(!note.hidden))};
