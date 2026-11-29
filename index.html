@@ -2,7 +2,10 @@
 layout: null
 ---
 <!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Pulak Mehrotra</title>
-<link rel="stylesheet" href="assets/homepage.css"><main><article><h1>Pulak Mehrotra</h1><p>{% capture intro %}{% include_relative homepage/text.md %}{% endcapture %}{{ intro | markdownify | remove_first: "<p>" | split: "</p>" | first }}<sub><button aria-expanded="false" aria-controls="note" id="toggle" aria-label="Toggle note 1">1</button></sub></p><aside id="note" hidden><strong>1 · Measurement note</strong><p>{{ site.data.homepage.note | escape }}</p></aside>
+<link rel="stylesheet" href="assets/homepage.css"><main><article><h1>Pulak Mehrotra</h1>{% capture intro %}{% include_relative homepage/text.md %}{% endcapture %}
+{% capture note_marker %}<sub><button aria-expanded="false" aria-controls="note" id="toggle" aria-label="Toggle note 1">1</button></sub></p>{% endcapture %}
+{{ intro | markdownify | replace_first: "</p>", note_marker }}
+<aside id="note" hidden><strong>1 · Measurement note</strong><p>{{ site.data.homepage.note | escape }}</p></aside>
 <section>
 <h2>Research</h2>
 <div class="research-layout"><div class="institutions"><h3>Columbia · Graduate research</h3><ol class="citations">
