@@ -1,35 +1,81 @@
-<!DOCTYPE html>
-<html>
-  <head>
-    <meta charset="utf-8">
-    <title>Edward Tufte on GitHub</title>
-    <link rel="stylesheet" href="et-book/et-book.css">
-    <link rel="stylesheet" href="css/index-page-base.css">
-  </head>
-  <body>
-    <h1>Edward Tufte</h1>
-    <p>GitHub Projects</p>
-
-    <h2><a href="et-book">ET Book</a></h2>
-    <p>A webfont of the typeface used in ET’s books.</p>
-
-    <h2><a href="tufte-css/">Tufte CSS</a></h2>
-    <p>A CSS library for creating beautiful Tufte-inspired HTML documents.</p>
-
-    <h2><a href="presenter">Presenter</a></h2>
-    <p>A website tool for building presentations/reports with no coding required.</p>
-
-    <br>
-    <br>
-    
-    <p>Other Community Projects</p>
-    
-    <h2><a href="http://rstudio.github.io/tufte/">Tufte LaTex</a></h2>
-    <p>Create beautiful Tufte-inspired LaTex documents.</p>
-
-    <br>
-    <br>
-    
-    <p><a href="https://github.com/edwardtufte">@edwardtufte</a></p>
-  </body>
-</html>
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Pulak Mehrotra</title>
+<style>
+:root{--paper:#f2e8d5;--ink:#302924;--accent:#842e3a}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:19px/1.6 "Iowan Old Style",serif}header{display:flex;flex-wrap:wrap;gap:1rem;padding:1rem 6vw;border-bottom:1px solid currentColor;font:14px/1.5 system-ui}label{display:grid;gap:.25rem}select,button{font:inherit;color:inherit;background:transparent}select{padding:.35rem}main{max-width:960px;margin:6vh auto;padding:0 5vw;display:grid;grid-template-columns:minmax(0,2fr) minmax(160px,1fr);gap:5%}h1,h2{font-weight:400;line-height:1.12}h1{font-size:clamp(34px,4vw,48px)}h2{margin-top:2em;font-size:1.45em}button{border:0;color:var(--accent);cursor:pointer;text-decoration:underline}aside{border-left:2px solid var(--accent);padding-left:1em;align-self:start;margin-top:6em;font-size:.88em}.sample{color:var(--accent)}small{font:12px system-ui} @media(max-width:650px){main{display:block}aside{margin:1em 0}}
+details{margin:3rem 0;font-size:.95em}summary{cursor:pointer}#specimens p{padding:.6rem 0;border-bottom:1px solid #cec3ae}#specimens small{display:block} body{font-family:var(--prose,"Iowan Old Style"),serif}h1{font-family:var(--name,inherit)}.entries{padding:0;list-style:none}.entries li+li{margin-top:1.25em}.entries p{margin:.15em 0 0;font-size:.92em;line-height:1.45}.paper{margin:0;font-size:1em}.paper summary{color:var(--accent)}.paper summary small{display:block;color:var(--ink);margin-left:1.3em}.paper[open]>p,.paper>small{margin-left:1.3em}.citations{padding-left:1.5em;line-height:1.45}.citations li{margin:0 0 1.15em;padding-left:.2em}.citations li::marker{font-variant-numeric:oldstyle-nums}.citations a,.citations summary{color:var(--accent)}.citations details{margin:.2em 0;font-size:.86em}.citations details p{margin:.25em 0}main{display:block;position:relative}main article>p,main article>section:not(:has(.research-layout)){max-width:55ch}.research-layout{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(200px,1fr);gap:2rem}.map{margin:0}.map svg{width:100%;height:auto}.map figcaption{text-align:center;font-size:.8em}main>aside{position:absolute;left:75%;top:0;background:var(--paper);z-index:1}@media(max-width:680px){.research-layout{display:block}.map{max-width:290px}}.map svg[hidden]{display:none}.map label{max-width:12em;font-size:.85em}.copy{font:12px system-ui;padding:.2rem}.reference{display:block}.reference cite{font-weight:700}.citations a{color:var(--accent);text-underline-offset:.15em}.citations li:target{outline:1px solid var(--accent);outline-offset:.35em}#venn a:hover circle:last-of-type,#venn a:focus circle:last-of-type{stroke:var(--ink);stroke-width:3}.institutions h3{font:italic 1em var(--prose,Georgia),serif;padding-top:.8em;border-top:1px dotted #857965;margin:0}.institutions .citations{margin-top:.65em}</style><main><article><h1>Pulak Mehrotra</h1><p>I work on systems for machine learning at Columbia. I came to systems through linear algebra and signal processing, first in load forecasting and then in wireless networks. These days I’m measuring what happens to a frame on a Jetson Thor when two other models want the GPU.<sub><button aria-expanded="false" aria-controls="note" id="toggle" aria-label="Toggle note 1">1</button></sub></p><aside id="note" hidden><strong>1 · Measurement note</strong><p>Latency starts when the frame arrives. Time spent waiting for the GPU counts toward its deadline.</p></aside><section>
+<h2>Research</h2>
+<div class="research-layout"><div class="institutions"><h3>Columbia · Graduate research</h3><ol class="citations">
+  <li id="ms-thesis" tabindex="-1"><span class="reference">Pulak Mehrotra. <cite>Latency-Bound Inference for Physical AI</cite>. M.S. thesis, Columbia University. Work in progress.</span> <button type="button" class="copy">Copy citation</button> <small>PDF forthcoming · Video forthcoming</small>
+    <details><summary>About this work</summary><p>I study how sharing a GPU changes whether an inference request finishes before its deadline.</p></details>
+  </li>
+  <li id="fence" tabindex="-1"><span class="reference">Pulak Mehrotra (shared first author). <cite>Fence: Safe Dynamic Spatial Sharing for GPUs</cite>. Submitted to ASPLOS ’27.</span> <button type="button" class="copy">Copy citation</button> <small>PDF forthcoming</small>
+    <details><summary>About this work</summary><p>Fence inserts checks into compiled GPU kernels so a faulty kernel can be stopped while other programs keep running.</p></details>
+  </li>
+</ol><h3>UC San Diego · Visiting undergraduate research</h3><ol class="citations" start="3">
+  <li id="ug-thesis" tabindex="-1"><span class="reference">Pulak Mehrotra. <cite>Towards Cellular Digital Twins</cite>. Undergraduate thesis, BITS Pilani. Research conducted at UC San Diego, 2025.</span> <button type="button" class="copy">Copy citation</button> <small>PDF forthcoming</small>
+    <details><summary>About this work</summary><p>I built a cellular digital twin to reproduce the radio conditions a 5G application encounters on a real network.</p></details>
+  </li>
+</ol><h3>BITS Pilani · Undergraduate years</h3><ol class="citations" start="4">
+  <li id="patent" tabindex="-1"><strong>Patent application</strong> · Wireless systems<br><small>Saankhya Labs / Tejas Networks · Undergraduate internship</small><details><summary>About this work</summary><p>Application details forthcoming.</p></details></li>
+  <li id="poster" tabindex="-1"><span class="reference">Pulak Mehrotra, R. Harish, and Sandeep Joshi. <cite>Energy Disaggregation and Short-Term Load Forecasting Using The Viterbi Algorithm and DNNs</cite>. Poster, AI Impact Workshop, IIT Bombay, 2023.</span> <button type="button" class="copy">Copy citation</button> <small>PDF forthcoming</small>
+    <details><summary>About this work</summary><p>We used readings from a shared power meter to estimate individual appliance demand and forecast the next load.</p></details>
+  </li>
+</ol></div>
+<figure class="map"><svg id="venn" viewBox="0 0 320 285" role="group" aria-labelledby="map-title map-desc">
+<title id="map-title">Research interests</title>
+<desc id="map-desc">Systems is the largest circle. The M.S. thesis (1) and patent application (4) combine systems, machine learning, and signal processing. Fence (2) sits within systems. The undergraduate thesis (3) connects systems and signal processing. The poster (5) connects ML and signal processing.</desc>
+<g stroke="#817665" stroke-width="1">
+<circle cx="125" cy="129" r="118" fill="#507d8a" fill-opacity=".32"/>
+<circle cx="216" cy="110" r="82" fill="#b47b43" fill-opacity=".26"/>
+<circle cx="202" cy="179" r="83" fill="#829050" fill-opacity=".26"/>
+</g>
+<g fill="currentColor" text-anchor="middle"><text x="77" y="73" font-size="20" font-weight="bold">Systems</text><text x="250" y="77" font-size="15">ML</text><text x="205" y="226" font-size="14">Signal processing</text></g>
+<a href="#ms-thesis" aria-label="1. M.S. thesis"><title>M.S. thesis</title><circle cx="175" cy="125" r="19" fill="transparent"/><circle cx="175" cy="125" r="12" fill="var(--accent)"/><text x="175" y="130" fill="white" text-anchor="middle" font-size="16">1</text></a>
+<a href="#fence" aria-label="2. Fence paper"><title>Fence paper</title><circle cx="68" cy="115" r="21" fill="transparent"/><circle cx="68" cy="115" r="12" fill="var(--accent)"/><text x="68" y="120" fill="white" text-anchor="middle" font-size="16">2</text></a>
+<a href="#ug-thesis" aria-label="3. Undergraduate thesis"><title>Undergraduate thesis</title><circle cx="146" cy="194" r="19" fill="transparent"/><circle cx="146" cy="194" r="12" fill="var(--accent)"/><text x="146" y="199" fill="white" text-anchor="middle" font-size="16">3</text></a>
+<a href="#patent" aria-label="4. Wireless systems patent application"><title>Wireless systems patent application</title><circle cx="193" cy="165" r="19" fill="transparent"/><circle cx="193" cy="165" r="12" fill="var(--accent)"/><text x="193" y="170" fill="white" text-anchor="middle" font-size="16">4</text></a>
+<a href="#poster" aria-label="5. IIT Bombay poster"><title>IIT Bombay poster</title><circle cx="255" cy="151" r="19" fill="transparent"/><circle cx="255" cy="151" r="12" fill="var(--accent)"/><text x="255" y="156" fill="white" text-anchor="middle" font-size="16">5</text></a></svg><figcaption>Select a number to open its research entry.</figcaption></figure></div>
+</section>
+<section>
+<h2>Essays</h2>
+<ul class="entries">
+  <li>
+    <span class="sample">scaling speculative decoding is a distributed systems problem</span>
+    <p>I want to know when it pays to put the draft model on a second GPU. How many tokens does it need to get right to cover the trip?</p>
+  </li>
+  <li>
+    <span class="sample">interference as a repression to bounding latency</span>
+    <p>Two neighbors kept a shared GPU busy. Every one of my twelve frames missed its three-second deadline. What would it take to promise an answer on time?</p>
+  </li>
+  <li>
+    <span class="sample">scheduling should ripple through the stack</span>
+    <p>I’d like to follow one request from the serving queue down to the GPU and see where its deadline gets lost.</p>
+  </li>
+</ul>
+</section>
+</article></main>
+<script>
+document.querySelectorAll('#venn a').forEach(link => {
+  link.addEventListener('click', () => {
+    const entry = document.querySelector(link.getAttribute('href'));
+    entry.querySelector('details').open = true;
+    entry.focus();
+  });
+});
+for (const button of document.querySelectorAll('.copy')) {
+  button.onclick = async () => {
+    const reference = button.previousElementSibling;
+    try {
+      await navigator.clipboard.writeText(reference.textContent.trim());
+      button.textContent = 'Copied';
+    } catch {
+      const range = document.createRange();
+      range.selectNodeContents(reference);
+      const selection = window.getSelection();
+      selection.removeAllRanges();
+      selection.addRange(range);
+      button.textContent = 'Citation selected — copy';
+    }
+  };
+}
+const mobile=matchMedia('(max-width:650px)');function place(){if(mobile.matches)toggle.closest('p').after(note);else document.querySelector('main').append(note)}place();mobile.addEventListener('change',place);toggle.onclick=()=>{note.hidden=!note.hidden;toggle.setAttribute('aria-expanded',String(!note.hidden))};
+</script></html>
