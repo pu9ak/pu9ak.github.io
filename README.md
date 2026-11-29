@@ -1,6 +1,6 @@
 # Pulak Mehrotra
 
-[Visit the live homepage](https://pu9ak.github.io/pulak999.github.io/).
+[Visit the live homepage](https://pu9ak.github.io/).
 
 ## Editing the homepage
 
