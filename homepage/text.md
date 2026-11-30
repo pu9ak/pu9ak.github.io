@@ -1,3 +1,3 @@
 I work on <strong><u>systems for machine learning</u></strong> at Columbia. I graduated from BITS Pilani in 2025 and spent my senior year doing research in the [WCSNG at UC San Diego](https://wcsng.ucsd.edu/). I also interned at Saankhya Labs, now part of [Tejas Networks](https://www.tejasnetworks.com/).
-als
-I like working on problems people face in the real world. I talk to engineers about what keeps breaking or slowing them down, then [measure what’s happening before I try to fix it](https://www.usenix.org/conference/atc19/presentation/keynote). Research gives me time to dig into hard problems and [share what I learn along the way](https://web.stanford.edu/~skatti/pubstatement.html).
+
+I prefer working on problems people face in the real world. I try to talk to engineers about where their limitations arise, then [measure what’s happening before I try to fix it](https://www.usenix.org/conference/atc19/presentation/keynote). Research gives me time to dig into hard problems and [share what I learn along the way](https://web.stanford.edu/~skatti/pubstatement.html).

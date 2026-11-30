@@ -1,7 +1,7 @@
 advisors:
   columbia:
     - { name: Asaf Cidon, url: "https://www.asafcidon.com/" }
-    - { name: Junfeng Yang, url: "https://www.engineering.columbia.edu/faculty-staff/directory/junfeng-yang" }
+    - { name: Junfeng Yang, url: "https://www.cs.columbia.edu/~junfeng/" }
     - { name: Kostis Kaffes, url: "https://www.cs.columbia.edu/~kkaffes/index.html" }
     - { name: Zishen Wan, url: "https://zishenwan.github.io/" }
   ucsd:
