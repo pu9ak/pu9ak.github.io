@@ -23,7 +23,7 @@ research:
   fence:
     title: "Fence: Safe Dynamic Spatial Sharing for GPUs"
     authors: "Vahab Jabrayilov, Pulak Mehrotra, Chenxi Huang, Jason Nieh, Junfeng Yang, and Kostis Kaffes. "
-    venue: ". Under submission to the USENIX Symposium on Operating Systems Design and Implementation (OSDI 2027)."
+    venue: ". Under submission to OSDI ’27."
     description: "Fence inserts checks into compiled GPU kernels so a faulty kernel can be stopped while other programs keep running."
 
   undergraduate_thesis:
