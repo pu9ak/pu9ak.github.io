@@ -27,7 +27,7 @@ research:
     description: "Fence inserts checks into compiled GPU kernels so a faulty kernel can be stopped while other programs keep running."
 
   undergraduate_thesis:
-    title: "Towards Wireless Digital Twins"
+    title: "Towards Cellular Digital Twins"
     authors: "Pulak Mehrotra"
     description: "I built a cellular digital twin to reproduce the radio conditions a 5G application encounters on a real network."
 
