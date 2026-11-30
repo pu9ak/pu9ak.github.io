@@ -32,7 +32,12 @@ research:
     description: "I built a cellular digital twin to reproduce the radio conditions a 5G application encounters on a real network."
 
   patent:
-    description: "Application details forthcoming."
+    title: "Techniques for Generating a Digital Twin Model to Perform Energy Saving in Mobile Communication Network"
+    applicant: "Tejas Networks India Ltd. "
+    venue: ". Indian patent application IN202441055147, filed July 2024; published as "
+    publication: "WO2026018284A1"
+    url: "https://patents.google.com/patent/WO2026018284A1/en"
+    description: "A digital twin of the network estimates where users are, so the network can decide which cells to switch off to save energy."
 
   poster:
     title: "Energy Disaggregation and Short-Term Load Forecasting Using The Viterbi Algorithm and DNNs"
