@@ -1,0 +1,5 @@
+<p class="advisors">Advisors:
+  {% for advisor in include.advisors %}
+    <a href="{{ advisor.url | escape }}">{{ advisor.name | escape }}</a>{% unless forloop.last %}, {% endunless %}
+  {% endfor %}
+</p>

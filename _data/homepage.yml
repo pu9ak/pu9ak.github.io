@@ -1,24 +1,34 @@
+advisors:
+  columbia:
+    - { name: Asaf Cidon, url: "https://www.asafcidon.com/" }
+    - { name: Junfeng Yang, url: "https://www.engineering.columbia.edu/faculty-staff/directory/junfeng-yang" }
+    - { name: Kostis Kaffes, url: "https://www.cs.columbia.edu/~kkaffes/index.html" }
+    - { name: Zishen Wan, url: "https://zishenwan.github.io/" }
+  ucsd:
+    - { name: Dinesh Bharadia, url: "https://dineshb.ucsd.edu/" }
+    - { name: Ish Jain, url: "https://ishjain.github.io/" }
+  bits_pilani:
+    - { name: Sandeep Joshi, url: "https://www.bits-pilani.ac.in/pilani/sandeep-joshi/" }
+
 transitions:
   ucsd_to_columbia: "The most interesting thing about my thesis was how heinous the system's performance was. At Columbia, I decided to go deeper into systems as a whole."
   bits_to_ucsd: "I finished my coursework in three years so I could spend my last year doing research at UC San Diego."
 
 research:
   ms_thesis:
-    title: "Latency-Bound Inference for Physical AI"
-    authors: "Pulak Mehrotra. "
-    venue: ". M.S. thesis, Columbia University. Work in progress."
+    title: "Towards Latency-Bounded Inference on GPUs"
+    authors: "Pulak Mehrotra"
     description: "I study how sharing a GPU changes whether an inference request finishes before its deadline."
 
   fence:
     title: "Fence: Safe Dynamic Spatial Sharing for GPUs"
-    authors: "Pulak Mehrotra (shared first author). "
-    venue: ". Submitted to ASPLOS ’27."
+    authors: "Vahab Jabrayilov, Pulak Mehrotra, Chenxi Huang, Jason Nieh, Junfeng Yang, and Kostis Kaffes. "
+    venue: ". Under submission to the USENIX Symposium on Operating Systems Design and Implementation (OSDI 2027)."
     description: "Fence inserts checks into compiled GPU kernels so a faulty kernel can be stopped while other programs keep running."
 
   undergraduate_thesis:
-    title: "Towards Cellular Digital Twins"
-    authors: "Pulak Mehrotra. "
-    venue: ". Undergraduate thesis, BITS Pilani. Research conducted at UC San Diego, 2025."
+    title: "Towards Wireless Digital Twins"
+    authors: "Pulak Mehrotra"
     description: "I built a cellular digital twin to reproduce the radio conditions a 5G application encounters on a real network."
 
   patent:
@@ -27,7 +37,7 @@ research:
   poster:
     title: "Energy Disaggregation and Short-Term Load Forecasting Using The Viterbi Algorithm and DNNs"
     authors: "Pulak Mehrotra, R. Harish, and Sandeep Joshi. "
-    venue: ". Poster, AI Impact Workshop, IIT Bombay, 2023."
+    venue: ". Poster presented at the AI Impact Workshop, IIT Bombay, April 2023."
     description: "We used readings from a shared power meter to estimate individual appliance demand and forecast the next load."
 
 essays:
