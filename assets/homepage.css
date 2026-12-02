@@ -104,3 +104,9 @@ details{margin:3rem 0;font-size:.95em}summary{cursor:pointer}#specimens p{paddin
     content: " · ";
   }
 }
+
+/* Intro links in the same dark red as the rest of the site. */
+main article > p a {
+  color: var(--accent);
+  text-underline-offset: .15em;
+}
