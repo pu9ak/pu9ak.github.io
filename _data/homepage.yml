@@ -1,3 +1,13 @@
+# CV sits to the right of the intro's second paragraph. Update "updated" (MM/YY)
+# whenever pdfs/cv.pdf changes.
+cv: { url: /pdfs/cv.pdf, updated: "12/26" }
+
+links:
+  - { name: pm3371@columbia.edu, url: "mailto:pm3371@columbia.edu" }
+  - { name: GitHub, url: "https://github.com/pu9ak" }
+
+# PDFs: drop the file in pdfs/ and set pdf: to its path (e.g. /pdfs/ug-thesis.pdf).
+# An empty pdf: shows "PDF forthcoming".
 advisors:
   columbia:
     - { name: Asaf Cidon, url: "https://www.asafcidon.com/" }
@@ -18,18 +28,21 @@ research:
   ms_thesis:
     title: "Towards Latency-Bounded Inference on GPUs"
     authors: "Pulak Mehrotra"
-    description: "I study how sharing a GPU changes whether an inference request finishes before its deadline."
+    description: "I ask where AI inference on satellites and robots misses its deadlines. I built a deadline harness where the simulator keeps running in real time and latency is measured instead of assumed. With two other models sharing a satellite's Jetson, every frame misses a 3-second deadline, whether the GPU is time-sliced or partitioned."
+    pdf: ""
 
   fence:
     title: "Fence: Safe Dynamic Spatial Sharing for GPUs"
     authors: "Vahab Jabrayilov, Pulak Mehrotra, Chenxi Huang, Jason Nieh, Junfeng Yang, and Kostis Kaffes. "
     venue: ". Under submission to OSDI ’27."
-    description: "Fence inserts checks into compiled GPU kernels so a faulty kernel can be stopped while other programs keep running."
+    description: "When programs share a GPU, one program's faulting kernel can crash every other program on it. Fence keeps the fault with the program that caused it, by rewriting each compiled kernel to add memory checks before it runs."
+    pdf: ""
 
   undergraduate_thesis:
     title: "Towards Cellular Digital Twins"
     authors: "Pulak Mehrotra"
-    description: "I built a cellular digital twin to reproduce the radio conditions a 5G application encounters on a real network."
+    description: "I built TinyTwin, a cellular digital twin that emulates a live 5G network. The twin could not keep up with real time, because the industry-standard channel model it ran was too expensive to compute, so I designed a much cheaper channel model that led to the same output."
+    pdf: ""
 
   patent:
     title: "Techniques for Generating a Digital Twin Model to Perform Energy Saving in Mobile Communication Network"
@@ -37,23 +50,30 @@ research:
     venue: ". Indian patent application IN202441055147, filed July 2024; published as "
     publication: "WO2026018284A1"
     url: "https://patents.google.com/patent/WO2026018284A1/en"
-    description: "A digital twin of the network estimates where users are, so the network can decide which cells to switch off to save energy."
+    description: "A digital twin of the network estimates where users are, so the network can decide which cells to switch off. At Saankhya, I designed the policy that switches O-RAN base stations on and off with demand, which saved 24–32% of energy in ns-3."
 
   poster:
     title: "Energy Disaggregation and Short-Term Load Forecasting Using The Viterbi Algorithm and DNNs"
     authors: "Pulak Mehrotra, R. Harish, and Sandeep Joshi. "
     venue: ". Poster presented at the AI Impact Workshop, IIT Bombay, April 2023."
-    description: "We used readings from a shared power meter to estimate individual appliance demand and forecast the next load."
+    description: "We used a Hidden Markov Model to estimate individual appliance demand from a shared power meter and forecast the next load, despite faulty meter readings. I presented it as the only undergraduate at the workshop."
+    pdf: ""
 
 essays:
   speculative_decoding:
+    url: /essays/speculative-decoding/
+    status: draft
     title: "scaling speculative decoding is a distributed systems problem"
     description: "I want to know when it pays to put the draft model on a second GPU. How many tokens does it need to get right to cover the trip?"
 
   interference:
+    url: /essays/interference/
+    status: draft
     title: "interference as a repression to bounding latency"
     description: "Two neighbors kept a shared GPU busy. Every one of my twelve frames missed its three-second deadline. What would it take to promise an answer on time?"
 
   scheduling:
+    url: /essays/scheduling/
+    status: draft
     title: "scheduling should ripple through the stack"
     description: "I’d like to follow one request from the serving queue down to the GPU and see where its deadline gets lost."

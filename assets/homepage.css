@@ -10,3 +10,92 @@ details{margin:3rem 0;font-size:.95em}summary{cursor:pointer}#specimens p{paddin
   color: var(--accent);
   text-underline-offset: .15em;
 }
+
+.links {
+  margin: -.6em 0 1.6em;
+  font: 14px/1.5 system-ui;
+}
+
+.links a,
+.pdf,
+.entries a.sample,
+.essay a {
+  color: var(--accent);
+  text-underline-offset: .15em;
+}
+
+.essay > * {
+  max-width: 62ch;
+}
+
+.essay .home {
+  margin: 0 0 2.5em;
+  font: 14px/1.5 system-ui;
+}
+
+.essay .home.end {
+  margin: 3em 0 0;
+}
+
+.essay h1 {
+  font-size: clamp(2.2rem, 5vw, 3.4rem);
+  letter-spacing: -.02em;
+  margin: 0 0 .4em;
+}
+
+.essay .dek {
+  font-style: italic;
+  font-size: 1.1em;
+  line-height: 1.5;
+  margin: 0 0 .6em;
+}
+
+.essay .meta {
+  font: 13px/1.5 system-ui;
+  margin: 0 0 2.5em;
+  padding-bottom: 1.2em;
+  border-bottom: 1px dotted #857965;
+}
+
+.essay h2 {
+  margin-top: 1.6em;
+}
+
+/* CV link at the far right, level with the first line of the intro's second
+   paragraph. The wrapper has no height, so the paragraphs flow as if it were
+   not there. On narrow screens it becomes a normal line between them. */
+.cv-note {
+  position: relative;
+  height: 0;
+}
+
+.cv-note p {
+  position: absolute;
+  right: 0;
+  top: .15em;
+  margin: 0;
+  max-width: none;
+  font-size: 1.2em;
+  line-height: 1.3;
+  white-space: nowrap;
+}
+
+.cv-note a {
+  color: var(--accent);
+  text-underline-offset: .15em;
+}
+
+.cv-note span {
+  font: 13px/1.5 system-ui;
+}
+
+@media (max-width: 900px) {
+  .cv-note {
+    height: auto;
+  }
+
+  .cv-note p {
+    position: static;
+    margin: 1em 0 0;
+  }
+}

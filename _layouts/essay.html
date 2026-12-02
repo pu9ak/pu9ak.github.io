@@ -1,0 +1,12 @@
+{% assign essay = site.data.homepage.essays[page.essay] %}<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{{ essay.title | escape }} · Pulak Mehrotra</title>
+<meta name="description" content="{{ essay.description | escape }}">
+<link rel="stylesheet" href="/assets/homepage.css"><main><article class="essay">
+<p class="home"><a href="/">← Pulak Mehrotra</a></p>
+<div class="essay-head">
+<h1>{{ essay.title | escape }}</h1>
+<p class="dek">{{ essay.description | escape }}</p>
+<p class="meta">{% if essay.status == "draft" %}Draft{% if page.started %} · started {{ page.started }}{% endif %}{% else %}{{ page.published }}{% endif %}</p>
+</div>
+{{ content }}
+<p class="home end"><a href="/">← Back to the homepage</a></p>
+</article></main></html>

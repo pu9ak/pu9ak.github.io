@@ -6,6 +6,9 @@
 
 - Edit the introduction in [homepage/text.md](homepage/text.md).
 - Edit research citations, descriptions, move stories, and essay listings in [_data/homepage.yml](_data/homepage.yml).
+- Essays: each one is a page in [essays/](essays/) that uses [_layouts/essay.html](_layouts/essay.html). Its title, one-line description and draft status come from the `essays` list in `_data/homepage.yml`; write the body in the essay's `.md` file. Remove `status: draft` once it is finished.
+- PDFs: put the file in [pdfs/](pdfs/) and set that entry's `pdf:` in `_data/homepage.yml` (for example `pdf: /pdfs/ug-thesis.pdf`). An empty `pdf:` shows "PDF forthcoming".
+- CV: [pdfs/cv.pdf](pdfs/cv.pdf) is the phone-free build of `phd-apps/docs/cv-web.tex`. When you replace it, update `cv.updated` (MM/YY) in `_data/homepage.yml`.
 - GitHub Pages renders the sources with Jekyll when changes reach main. The homepage layout is in index.html. Its styles and interactions are in assets/homepage.css and assets/homepage.js.
 
 ## Original blog template

@@ -2,30 +2,32 @@
 layout: null
 ---
 <!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Pulak Mehrotra</title>
-<link rel="stylesheet" href="assets/homepage.css"><main><article><h1>Pulak Mehrotra</h1>{% capture intro %}{% include_relative homepage/text.md %}{% endcapture %}
-{{ intro | markdownify }}
+<link rel="stylesheet" href="assets/homepage.css"><main><article><h1>Pulak Mehrotra</h1><p class="links">{% for link in site.data.homepage.links %}<a href="{{ link.url | escape }}">{{ link.name | escape }}</a>{% unless forloop.last %} · {% endunless %}{% endfor %}</p>{% capture intro %}{% include_relative homepage/text.md %}{% endcapture %}
+{% capture cv_note %}</p>
+<div class="cv-note"><p><a href="{{ site.data.homepage.cv.url | escape }}">CV</a> <span>({{ site.data.homepage.cv.updated | escape }})</span></p></div>{% endcapture %}
+{{ intro | markdownify | replace_first: "</p>", cv_note }}
 <section>
 <h2>Research</h2>
 <div class="research-layout"><div class="institutions"><h3>Columbia · Graduate research</h3>
 {% include advisors.html advisors=site.data.homepage.advisors.columbia %}
 <ol class="citations">
-  <li id="ms-thesis" tabindex="-1"><span class="reference">{{ site.data.homepage.research.ms_thesis.authors | escape | replace: "Pulak Mehrotra", "<strong>Pulak Mehrotra</strong>" }}, <cite>{{ site.data.homepage.research.ms_thesis.title | escape }}</cite></span> <button type="button" class="copy">Copy citation</button> <small>PDF forthcoming · Video forthcoming</small>
+  <li id="ms-thesis" tabindex="-1"><span class="reference">{{ site.data.homepage.research.ms_thesis.authors | escape | replace: "Pulak Mehrotra", "<strong>Pulak Mehrotra</strong>" }}, <cite>{{ site.data.homepage.research.ms_thesis.title | escape }}</cite></span> <button type="button" class="copy">Copy citation</button> <small>{% if site.data.homepage.research.ms_thesis.pdf != "" and site.data.homepage.research.ms_thesis.pdf %}<a class="pdf" href="{{ site.data.homepage.research.ms_thesis.pdf | escape }}">PDF</a>{% else %}PDF forthcoming{% endif %} · Video forthcoming</small>
     <details><summary>About this work</summary><p>{{ site.data.homepage.research.ms_thesis.description | escape }}</p></details>
   </li>
-  <li id="fence" tabindex="-1"><span class="reference">{% assign fence_authors = site.data.homepage.research.fence.authors | escape %}{{ fence_authors | replace: "Vahab Jabrayilov,", "Vahab Jabrayilov<sup>*</sup>," | replace: "Pulak Mehrotra,", "<strong>Pulak Mehrotra<sup>*</sup></strong>," }}<cite>{{ site.data.homepage.research.fence.title | escape }}</cite>{{ site.data.homepage.research.fence.venue | escape }}</span> <button type="button" class="copy">Copy citation</button> <small>* Shared first authorship</small> <small>PDF forthcoming</small>
+  <li id="fence" tabindex="-1"><span class="reference">{% assign fence_authors = site.data.homepage.research.fence.authors | escape %}{{ fence_authors | replace: "Vahab Jabrayilov,", "Vahab Jabrayilov<sup>*</sup>," | replace: "Pulak Mehrotra,", "<strong>Pulak Mehrotra<sup>*</sup></strong>," }}<cite>{{ site.data.homepage.research.fence.title | escape }}</cite>{{ site.data.homepage.research.fence.venue | escape }}</span> <button type="button" class="copy">Copy citation</button> <small>* Shared first authorship</small> <small>{% if site.data.homepage.research.fence.pdf != "" and site.data.homepage.research.fence.pdf %}<a class="pdf" href="{{ site.data.homepage.research.fence.pdf | escape }}">PDF</a>{% else %}PDF forthcoming{% endif %}</small>
     <details><summary>About this work</summary><p>{{ site.data.homepage.research.fence.description | escape }}</p></details>
   </li>
 </ol><details class="move"><summary aria-label="Read about the move from UC San Diego to Columbia"><svg viewBox="0 0 50 70" aria-hidden="true"><path d="M7 62 C14 58 33 61 39 51 S37 37 32 43 C25 51 18 47 21 37 C25 27 36 26 31 9"/><path d="M24 18 Q28 15 31 8 L38 16"/></svg><span>CA → NY</span></summary><p>{{ site.data.homepage.transitions.ucsd_to_columbia | escape }}</p></details><h3>UC San Diego · Visiting undergraduate research</h3>
 {% include advisors.html advisors=site.data.homepage.advisors.ucsd %}
 <ol class="citations" start="3">
-  <li id="ug-thesis" tabindex="-1"><span class="reference">{{ site.data.homepage.research.undergraduate_thesis.authors | escape | replace: "Pulak Mehrotra", "<strong>Pulak Mehrotra</strong>" }}, <cite>{{ site.data.homepage.research.undergraduate_thesis.title | escape }}</cite></span> <button type="button" class="copy">Copy citation</button> <small>PDF forthcoming</small>
+  <li id="ug-thesis" tabindex="-1"><span class="reference">{{ site.data.homepage.research.undergraduate_thesis.authors | escape | replace: "Pulak Mehrotra", "<strong>Pulak Mehrotra</strong>" }}, <cite>{{ site.data.homepage.research.undergraduate_thesis.title | escape }}</cite></span> <button type="button" class="copy">Copy citation</button> <small>{% if site.data.homepage.research.undergraduate_thesis.pdf != "" and site.data.homepage.research.undergraduate_thesis.pdf %}<a class="pdf" href="{{ site.data.homepage.research.undergraduate_thesis.pdf | escape }}">PDF</a>{% else %}PDF forthcoming{% endif %}</small>
     <details><summary>About this work</summary><p>{{ site.data.homepage.research.undergraduate_thesis.description | escape }}</p></details>
   </li>
 </ol><details class="move"><summary aria-label="Read about the move from BITS Pilani to UC San Diego"><svg viewBox="0 0 50 70" aria-hidden="true"><path d="M41 59 C29 68 9 57 12 46 C15 34 36 37 35 46 C34 56 9 52 15 34 C18 25 25 22 20 8"/><path d="M13 18 L20 7 Q22 13 28 15"/></svg><span>India → USA</span></summary><p>{{ site.data.homepage.transitions.bits_to_ucsd | escape }}</p></details><h3>BITS Pilani · Undergraduate years</h3>
 {% include advisors.html advisors=site.data.homepage.advisors.bits_pilani %}
 <ol class="citations" start="4">
   <li id="patent" tabindex="-1"><span class="reference">{{ site.data.homepage.research.patent.applicant | escape }}<cite>{{ site.data.homepage.research.patent.title | escape }}</cite>{{ site.data.homepage.research.patent.venue | escape }}<a href="{{ site.data.homepage.research.patent.url }}">{{ site.data.homepage.research.patent.publication | escape }}</a>.</span> <button type="button" class="copy">Copy citation</button><br><small>Saankhya Labs / Tejas Networks · Undergraduate internship · Contributor</small><details><summary>About this work</summary><p>{{ site.data.homepage.research.patent.description | escape }}</p></details></li>
-  <li id="poster" tabindex="-1"><span class="reference">{{ site.data.homepage.research.poster.authors | escape | replace: "Pulak Mehrotra", "<strong>Pulak Mehrotra</strong>" }}<cite>{{ site.data.homepage.research.poster.title | escape }}</cite>{{ site.data.homepage.research.poster.venue | escape }}</span> <button type="button" class="copy">Copy citation</button> <small>PDF forthcoming</small>
+  <li id="poster" tabindex="-1"><span class="reference">{{ site.data.homepage.research.poster.authors | escape | replace: "Pulak Mehrotra", "<strong>Pulak Mehrotra</strong>" }}<cite>{{ site.data.homepage.research.poster.title | escape }}</cite>{{ site.data.homepage.research.poster.venue | escape }}</span> <button type="button" class="copy">Copy citation</button> <small>{% if site.data.homepage.research.poster.pdf != "" and site.data.homepage.research.poster.pdf %}<a class="pdf" href="{{ site.data.homepage.research.poster.pdf | escape }}">PDF</a>{% else %}PDF forthcoming{% endif %}</small>
     <details><summary>About this work</summary><p>{{ site.data.homepage.research.poster.description | escape }}</p></details>
   </li>
 </ol></div>
@@ -47,18 +49,12 @@ layout: null
 <section>
 <h2>Essays</h2>
 <ul class="entries">
+  {% for pair in site.data.homepage.essays %}{% assign essay = pair[1] %}
   <li>
-    <span class="sample">{{ site.data.homepage.essays.speculative_decoding.title | escape }}</span>
-    <p>{{ site.data.homepage.essays.speculative_decoding.description | escape }}</p>
+    <a class="sample" href="{{ essay.url | escape }}">{{ essay.title | escape }}</a>{% if essay.status == "draft" %} <small>Draft</small>{% endif %}
+    <p>{{ essay.description | escape }}</p>
   </li>
-  <li>
-    <span class="sample">{{ site.data.homepage.essays.interference.title | escape }}</span>
-    <p>{{ site.data.homepage.essays.interference.description | escape }}</p>
-  </li>
-  <li>
-    <span class="sample">{{ site.data.homepage.essays.scheduling.title | escape }}</span>
-    <p>{{ site.data.homepage.essays.scheduling.description | escape }}</p>
-  </li>
+  {% endfor %}
 </ul>
 </section>
 </article></main>
