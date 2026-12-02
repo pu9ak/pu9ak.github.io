@@ -1,6 +1,6 @@
 {% assign essay = site.data.homepage.essays[page.essay] %}<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{{ essay.title | escape }} · Pulak Mehrotra</title>
 <meta name="description" content="{{ essay.description | escape }}">
-<link rel="stylesheet" href="/assets/homepage.css"><main><article class="essay">
+<link rel="stylesheet" href="/assets/homepage.css?v={{ site.time | date: '%s' }}"><main><article class="essay">
 <p class="home"><a href="/">← Pulak Mehrotra</a></p>
 <div class="essay-head">
 <h1>{{ essay.title | escape }}</h1>

@@ -1,9 +1,9 @@
-# CV sits to the right of the intro's second paragraph. Update "updated" (MM/YY)
-# whenever pdfs/cv.pdf changes.
-cv: { url: /pdfs/cv.pdf, updated: "12/26" }
-
+# Contact links, stacked at the far right of the intro. When pdfs/cv.pdf
+# changes, update the CV's "updated" (MM/YY).
 links:
   - { name: pm3371@columbia.edu, url: "mailto:pm3371@columbia.edu" }
+  - { name: CV, url: /pdfs/cv.pdf, updated: "12/26" }
+  - { name: LinkedIn, url: "https://www.linkedin.com/in/pulak-mehrotra/" }
   - { name: GitHub, url: "https://github.com/pu9ak" }
 
 # PDFs: drop the file in pdfs/ and set pdf: to its path (e.g. /pdfs/ug-thesis.pdf).

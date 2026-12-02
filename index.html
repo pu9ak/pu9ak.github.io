@@ -2,10 +2,10 @@
 layout: null
 ---
 <!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Pulak Mehrotra</title>
-<link rel="stylesheet" href="assets/homepage.css"><main><article><h1>Pulak Mehrotra</h1><p class="links">{% for link in site.data.homepage.links %}<a href="{{ link.url | escape }}">{{ link.name | escape }}</a>{% unless forloop.last %} · {% endunless %}{% endfor %}</p>{% capture intro %}{% include_relative homepage/text.md %}{% endcapture %}
-{% capture cv_note %}</p>
-<div class="cv-note"><p><a href="{{ site.data.homepage.cv.url | escape }}">CV</a> <span>({{ site.data.homepage.cv.updated | escape }})</span></p></div>{% endcapture %}
-{{ intro | markdownify | replace_first: "</p>", cv_note }}
+<link rel="stylesheet" href="/assets/homepage.css?v={{ site.time | date: '%s' }}"><main><article><h1>Pulak Mehrotra</h1>{% capture intro %}{% include_relative homepage/text.md %}{% endcapture %}
+{% capture contact %}</p>
+<div class="contact"><ul>{% for link in site.data.homepage.links %}<li><a href="{{ link.url | escape }}">{{ link.name | escape }}</a>{% if link.updated %} <span>({{ link.updated | escape }})</span>{% endif %}</li>{% endfor %}</ul></div>{% endcapture %}
+{{ intro | markdownify | replace_first: "</p>", contact }}
 <section>
 <h2>Research</h2>
 <div class="research-layout"><div class="institutions"><h3>Columbia · Graduate research</h3>
