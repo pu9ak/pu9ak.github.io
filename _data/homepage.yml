@@ -69,8 +69,8 @@ essays:
   interference:
     url: /essays/interference/
     status: draft
-    title: "interference as a repression to bounding latency"
-    description: "Two neighbors kept a shared GPU busy. Every one of my twelve frames missed its three-second deadline. What would it take to promise an answer on time?"
+    title: "adding scratch registers to compiled GPU kernels"
+    description: "Fence adds memory checks to compiled Ampere kernels. Where do those checks put their temporary values when the compiler has already assigned the registers?"
 
   scheduling:
     url: /essays/scheduling/
