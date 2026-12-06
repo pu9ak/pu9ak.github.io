@@ -1,7 +1,7 @@
 ---
 layout: essay
-essay: interference
-permalink: /essays/interference/
+essay: scratch_registers
+permalink: /essays/scratch-registers/
 started: December 2026
 ---
 

@@ -66,10 +66,10 @@ essays:
     title: "scaling speculative decoding is a distributed systems problem"
     description: "I want to know when it pays to put the draft model on a second GPU. How many tokens does it need to get right to cover the trip?"
 
-  interference:
-    url: /essays/interference/
+  scratch_registers:
+    url: /essays/scratch-registers/
     status: draft
-    title: "adding scratch registers to compiled GPU kernels"
+    title: "adding scratch registers to compiled SASS"
     description: "Fence adds memory checks to compiled Ampere kernels. Where do those checks put their temporary values when the compiler has already assigned the registers?"
 
   scheduling:
