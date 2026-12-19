@@ -1,0 +1,8 @@
+<footer class="site-footer">
+  <div class="footer-cols">
+    <ul aria-label="Contact">{% for link in site.data.homepage.links %}<li><a href="{{ link.url | escape }}">{{ link.name | escape }}</a>{% if link.updated %} <span>({{ link.updated | escape }})</span>{% endif %}</li>{% endfor %}</ul>
+    <ul aria-label="Sections"><li><a href="/">Home</a></li><li><a href="/#research">Research</a></li><li><a href="/#essays">Essays</a></li></ul>
+  </div>
+  <p class="footer-meta">Pulak Mehrotra · Columbia University</p>
+  <img class="bars-art" src="/assets/bars.svg" alt="">
+</footer>
