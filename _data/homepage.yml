@@ -1,5 +1,4 @@
-# Contact links: pills in the homepage hero and a column in the footer. The
-# entry named "CV" is also the nav button. When pdfs/cv.pdf
+# Contact links, stacked at the far right of the intro. When pdfs/cv.pdf
 # changes, update the CV's "updated" (MM/YY).
 links:
   - { name: pm3371@columbia.edu, url: "mailto:pm3371@columbia.edu" }

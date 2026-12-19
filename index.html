@@ -2,43 +2,13 @@
 layout: null
 ---
 <!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Pulak Mehrotra</title>
-{% include head.html %}
-<body class="home-page">
-{% include nav.html %}
-<header class="hero">
-  <span class="rule" aria-hidden="true"></span>
-  <p class="eyebrow">Columbia University</p>
-  <h1>Pulak Mehrotra</h1>
-  <p class="hero-sub">Systems for machine learning.</p>
-  <ul class="actions" aria-label="Contact">{% for link in site.data.homepage.links %}<li><a class="pill {% if forloop.first %}pill-light{% else %}pill-ghost{% endif %}" href="{{ link.url | escape }}">{{ link.name | escape }}{% if link.updated %} <span>{{ link.updated | escape }}</span>{% endif %}</a></li>{% endfor %}</ul>
-  <span class="rule" aria-hidden="true"></span>
-</header>
-<main>
-<section class="about" aria-labelledby="about">
-  <p class="eyebrow" id="about">About</p>
-  <div class="intro">{% capture intro %}{% include_relative homepage/text.md %}{% endcapture %}{{ intro | markdownify }}</div>
-</section>
-
-<section class="research" id="research" aria-labelledby="research-title">
-<div class="research-side">
-  <p class="eyebrow">Research</p>
-  <h2 id="research-title">Systems, machine learning, and signal processing.</h2>
-  <figure class="map"><svg id="venn" viewBox="0 0 320 285" role="group" aria-labelledby="map-title map-desc">
-  <title id="map-title">Research interests</title>
-  <desc id="map-desc">Systems is the largest circle. The M.S. thesis (1) and patent application (4) combine systems, machine learning, and signal processing. Fence (2) sits within systems. The undergraduate thesis (3) connects systems and signal processing. The poster (5) connects ML and signal processing.</desc>
-  <g stroke="#c2c2c2" stroke-width="1" fill="#050505">
-  <circle cx="125" cy="129" r="118" fill-opacity=".05"/>
-  <circle cx="216" cy="110" r="82" fill-opacity=".07"/>
-  <circle cx="202" cy="179" r="83" fill-opacity=".07"/>
-  </g>
-  <g fill="currentColor" text-anchor="middle" class="venn-labels"><text x="77" y="73" font-size="17">Systems</text><text x="250" y="77" font-size="14">ML</text><text x="205" y="226" font-size="13">Signal processing</text></g>
-  <a href="#ms-thesis" aria-label="1. M.S. thesis"><title>M.S. thesis</title><circle cx="175" cy="125" r="19" fill="transparent"/><circle cx="175" cy="125" r="12" fill="var(--black)"/><text x="175" y="129.5" fill="white" text-anchor="middle" font-size="12">1</text></a>
-  <a href="#fence" aria-label="2. Fence paper"><title>Fence paper</title><circle cx="68" cy="115" r="21" fill="transparent"/><circle cx="68" cy="115" r="12" fill="var(--black)"/><text x="68" y="119.5" fill="white" text-anchor="middle" font-size="12">2</text></a>
-  <a href="#ug-thesis" aria-label="3. Undergraduate thesis"><title>Undergraduate thesis</title><circle cx="146" cy="194" r="19" fill="transparent"/><circle cx="146" cy="194" r="12" fill="var(--black)"/><text x="146" y="198.5" fill="white" text-anchor="middle" font-size="12">3</text></a>
-  <a href="#patent" aria-label="4. Wireless systems patent application"><title>Wireless systems patent application</title><circle cx="193" cy="165" r="19" fill="transparent"/><circle cx="193" cy="165" r="12" fill="var(--black)"/><text x="193" y="169.5" fill="white" text-anchor="middle" font-size="12">4</text></a>
-  <a href="#poster" aria-label="5. IIT Bombay poster"><title>IIT Bombay poster</title><circle cx="255" cy="151" r="19" fill="transparent"/><circle cx="255" cy="151" r="12" fill="var(--black)"/><text x="255" y="155.5" fill="white" text-anchor="middle" font-size="12">5</text></a></svg><figcaption>Select a number to open its research entry.</figcaption></figure>
-</div>
-<div class="institutions"><h3>Columbia · Graduate research</h3>
+<link rel="stylesheet" href="/assets/homepage.css?v={{ site.time | date: '%s' }}"><main><article><h1>Pulak Mehrotra</h1>{% capture intro %}{% include_relative homepage/text.md %}{% endcapture %}
+{% capture contact %}</p>
+<div class="contact"><ul>{% for link in site.data.homepage.links %}<li><a href="{{ link.url | escape }}">{{ link.name | escape }}</a>{% if link.updated %} <span>({{ link.updated | escape }})</span>{% endif %}</li>{% endfor %}</ul></div>{% endcapture %}
+{{ intro | markdownify | replace_first: "</p>", contact }}
+<section>
+<h2>Research</h2>
+<div class="research-layout"><div class="institutions"><h3>Columbia · Graduate research</h3>
 {% include advisors.html advisors=site.data.homepage.advisors.columbia %}
 <ol class="citations">
   <li id="ms-thesis" tabindex="-1"><span class="reference">{{ site.data.homepage.research.ms_thesis.authors | escape | replace: "Pulak Mehrotra", "<strong>Pulak Mehrotra</strong>" }}, <cite>{{ site.data.homepage.research.ms_thesis.title | escape }}</cite></span> <small>{% if site.data.homepage.research.ms_thesis.pdf != "" and site.data.homepage.research.ms_thesis.pdf %}<a class="pdf" href="{{ site.data.homepage.research.ms_thesis.pdf | escape }}">PDF</a>{% else %}PDF forthcoming{% endif %} · Video forthcoming</small>
@@ -61,20 +31,31 @@ layout: null
     <details><summary>About this work</summary><p>{{ site.data.homepage.research.poster.description | escape }}</p></details>
   </li>
 </ol></div>
+<figure class="map"><svg id="venn" viewBox="0 0 320 285" role="group" aria-labelledby="map-title map-desc">
+<title id="map-title">Research interests</title>
+<desc id="map-desc">Systems is the largest circle. The M.S. thesis (1) and patent application (4) combine systems, machine learning, and signal processing. Fence (2) sits within systems. The undergraduate thesis (3) connects systems and signal processing. The poster (5) connects ML and signal processing.</desc>
+<g stroke="#817665" stroke-width="1">
+<circle cx="125" cy="129" r="118" fill="#507d8a" fill-opacity=".32"/>
+<circle cx="216" cy="110" r="82" fill="#b47b43" fill-opacity=".26"/>
+<circle cx="202" cy="179" r="83" fill="#829050" fill-opacity=".26"/>
+</g>
+<g fill="currentColor" text-anchor="middle"><text x="77" y="73" font-size="20" font-weight="bold">Systems</text><text x="250" y="77" font-size="15">ML</text><text x="205" y="226" font-size="14">Signal processing</text></g>
+<a href="#ms-thesis" aria-label="1. M.S. thesis"><title>M.S. thesis</title><circle cx="175" cy="125" r="19" fill="transparent"/><circle cx="175" cy="125" r="12" fill="var(--accent)"/><text x="175" y="130" fill="white" text-anchor="middle" font-size="16">1</text></a>
+<a href="#fence" aria-label="2. Fence paper"><title>Fence paper</title><circle cx="68" cy="115" r="21" fill="transparent"/><circle cx="68" cy="115" r="12" fill="var(--accent)"/><text x="68" y="120" fill="white" text-anchor="middle" font-size="16">2</text></a>
+<a href="#ug-thesis" aria-label="3. Undergraduate thesis"><title>Undergraduate thesis</title><circle cx="146" cy="194" r="19" fill="transparent"/><circle cx="146" cy="194" r="12" fill="var(--accent)"/><text x="146" y="199" fill="white" text-anchor="middle" font-size="16">3</text></a>
+<a href="#patent" aria-label="4. Wireless systems patent application"><title>Wireless systems patent application</title><circle cx="193" cy="165" r="19" fill="transparent"/><circle cx="193" cy="165" r="12" fill="var(--accent)"/><text x="193" y="170" fill="white" text-anchor="middle" font-size="16">4</text></a>
+<a href="#poster" aria-label="5. IIT Bombay poster"><title>IIT Bombay poster</title><circle cx="255" cy="151" r="19" fill="transparent"/><circle cx="255" cy="151" r="12" fill="var(--accent)"/><text x="255" y="156" fill="white" text-anchor="middle" font-size="16">5</text></a></svg><figcaption>Select a number to open its research entry.</figcaption></figure></div>
 </section>
-
-<section class="essays" id="essays" aria-labelledby="essays-title">
-<h2 id="essays-title">Essays</h2>
+<section>
+<h2>Essays</h2>
 <ul class="entries">
   {% for pair in site.data.homepage.essays %}{% assign essay = pair[1] %}
   <li>
-    {% if essay.status == "draft" %}<small>Draft</small>{% endif %}
-    <a class="sample" href="{{ essay.url | escape }}">{{ essay.title | escape }}</a>
+    <a class="sample" href="{{ essay.url | escape }}">{{ essay.title | escape }}</a>{% if essay.status == "draft" %} <small>Draft</small>{% endif %}
     <p>{{ essay.description | escape }}</p>
   </li>
   {% endfor %}
 </ul>
 </section>
-</main>
-{% include footer.html %}
-<script src="assets/homepage.js"></script></body></html>
+</article></main>
+<script src="assets/homepage.js"></script></html>
