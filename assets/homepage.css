@@ -55,19 +55,33 @@ details{margin:3rem 0;font-size:.95em}summary{cursor:pointer}#specimens p{paddin
   margin-top: 1.6em;
 }
 
-/* Contact links on one line under the intro's first paragraph. */
+/* The intro and the contact links. On wide screens the links stand in a
+   right-hand column, starting level with the intro's second paragraph. On
+   narrow screens they become one line after both paragraphs. */
+.intro {
+  display: grid;
+  grid-template-columns: minmax(0, 55ch) auto;
+  column-gap: 2rem;
+  justify-content: space-between;
+}
+
+.intro > p {
+  grid-column: 1;
+  margin: 0 0 1em;
+}
+
+.contact {
+  grid-column: 2;
+  grid-row: 2;
+}
+
 .contact ul {
-  margin: 1em 0 0;
+  margin: .15em 0 0;
   padding: 0;
   list-style: none;
-}
-
-.contact li {
-  display: inline;
-}
-
-.contact li + li::before {
-  content: " · ";
+  text-align: right;
+  line-height: 1.75;
+  white-space: nowrap;
 }
 
 .contact a {
@@ -79,8 +93,28 @@ details{margin:3rem 0;font-size:.95em}summary{cursor:pointer}#specimens p{paddin
   font: 12.5px/1.5 var(--mono);
 }
 
-/* Intro links in the same dark red as the rest of the site. */
-main article > p a {
+@media (max-width: 900px) {
+  .intro {
+    display: block;
+  }
+
+  .contact ul {
+    margin: 0 0 1em;
+    text-align: left;
+    white-space: normal;
+  }
+
+  .contact li {
+    display: inline;
+  }
+
+  .contact li + li::before {
+    content: " · ";
+  }
+}
+
+/* Intro links in the same colour as the rest of the site. */
+.intro > p a {
   color: var(--accent);
   text-underline-offset: .15em;
 }
@@ -88,10 +122,9 @@ main article > p a {
 /* Italic accents use the serif; Geist has no true italic. */
 .journey summary,.move .move-head,.essay .dek{font-family:var(--serif);font-size:1.08em}
 
-/* One column for the whole page: the Venn map sits above the research list,
-   and every entry's description is always shown. */
-main { max-width: calc(55ch + 10vw); }
-.research-layout { display: block; }
+/* One flow for the research: the Venn map sits above the list, at the
+   intro's width, and every entry's description is always shown. */
+.research-layout { display: block; max-width: 55ch; }
 .map { max-width: 340px; margin: 1em auto 2.25em; }
 .about-work { margin: .3em 0 0; font-size: .9em; color: var(--muted); }
 .move .move-head { color: var(--muted); }

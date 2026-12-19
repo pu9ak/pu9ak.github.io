@@ -4,9 +4,8 @@ layout: null
 <!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Pulak Mehrotra</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400..600&family=Geist+Mono:wght@400&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&display=swap">
 <link rel="stylesheet" href="/assets/homepage.css?v={{ site.time | date: '%s' }}"><main><article><h1>Pulak Mehrotra</h1>{% capture intro %}{% include_relative homepage/text.md %}{% endcapture %}
-{% capture contact %}</p>
-<div class="contact"><ul>{% for link in site.data.homepage.links %}<li><a href="{{ link.url | escape }}">{{ link.name | escape }}</a>{% if link.updated %} <span>({{ link.updated | escape }})</span>{% endif %}</li>{% endfor %}</ul></div>{% endcapture %}
-{{ intro | markdownify | replace_first: "</p>", contact }}
+<div class="intro">{{ intro | markdownify }}
+<div class="contact"><ul>{% for link in site.data.homepage.links %}<li><a href="{{ link.url | escape }}">{{ link.name | escape }}</a>{% if link.updated %} <span>({{ link.updated | escape }})</span>{% endif %}</li>{% endfor %}</ul></div></div>
 <section>
 <h2>Research</h2>
 <div class="research-layout"><figure class="map"><svg id="venn" viewBox="0 0 320 285" role="group" aria-labelledby="map-title map-desc">
