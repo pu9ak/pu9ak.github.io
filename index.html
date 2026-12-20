@@ -10,14 +10,14 @@ layout: null
 <h2>Research</h2>
 <div class="research-layout"><figure class="map"><svg id="venn" viewBox="0 0 320 285" role="group" aria-labelledby="map-title map-desc">
 <title id="map-title">Research interests</title>
-<desc id="map-desc">Systems is the largest circle. The M.S. thesis (1) and patent application (4) combine systems, machine learning, and signal processing. Fence (2) sits within systems. The undergraduate thesis (3) connects systems and signal processing. The poster (5) connects ML and signal processing.</desc>
+<desc id="map-desc">Systems is the largest circle. The M.S. thesis (1) combines systems and machine learning. The patent application (4) combines systems, machine learning, and signal processing. Fence (2) sits within systems. The undergraduate thesis (3) connects systems and signal processing. The poster (5) connects ML and signal processing.</desc>
 <g stroke="#d6d6d6" stroke-width="1">
 <circle cx="125" cy="129" r="118" fill="#0a0a0a" fill-opacity=".05"/>
 <circle cx="216" cy="110" r="82" fill="#0a0a0a" fill-opacity=".08"/>
 <circle cx="202" cy="179" r="83" fill="#c8441c" fill-opacity=".1"/>
 </g>
 <g fill="currentColor" text-anchor="middle"><text x="77" y="73" font-size="20" font-weight="bold">Systems</text><text x="250" y="77" font-size="15">ML</text><text x="205" y="226" font-size="14">Signal processing</text></g>
-<a href="#ms-thesis" aria-label="1. M.S. thesis"><title>M.S. thesis</title><circle cx="175" cy="125" r="19" fill="transparent"/><circle cx="175" cy="125" r="12" fill="var(--accent)"/><text x="175" y="130" fill="white" text-anchor="middle" font-size="16">1</text></a>
+<a href="#ms-thesis" aria-label="1. M.S. thesis"><title>M.S. thesis</title><circle cx="187" cy="67" r="19" fill="transparent"/><circle cx="187" cy="67" r="12" fill="var(--accent)"/><text x="187" y="72" fill="white" text-anchor="middle" font-size="16">1</text></a>
 <a href="#fence" aria-label="2. Fence paper"><title>Fence paper</title><circle cx="68" cy="115" r="21" fill="transparent"/><circle cx="68" cy="115" r="12" fill="var(--accent)"/><text x="68" y="120" fill="white" text-anchor="middle" font-size="16">2</text></a>
 <a href="#ug-thesis" aria-label="3. Undergraduate thesis"><title>Undergraduate thesis</title><circle cx="146" cy="194" r="19" fill="transparent"/><circle cx="146" cy="194" r="12" fill="var(--accent)"/><text x="146" y="199" fill="white" text-anchor="middle" font-size="16">3</text></a>
 <a href="#patent" aria-label="4. Wireless systems patent application"><title>Wireless systems patent application</title><circle cx="193" cy="165" r="19" fill="transparent"/><circle cx="193" cy="165" r="12" fill="var(--accent)"/><text x="193" y="170" fill="white" text-anchor="middle" font-size="16">4</text></a>
@@ -25,7 +25,7 @@ layout: null
 <div class="institutions"><h3>Columbia · Graduate research</h3>
 {% include advisors.html advisors=site.data.homepage.advisors.columbia %}
 <ol class="citations">
-  <li id="ms-thesis" tabindex="-1"><span class="reference">{{ site.data.homepage.research.ms_thesis.authors | escape | replace: "Pulak Mehrotra", "<strong>Pulak Mehrotra</strong>" }}, <cite>{{ site.data.homepage.research.ms_thesis.title | escape }}</cite></span> <small>{% if site.data.homepage.research.ms_thesis.pdf != "" and site.data.homepage.research.ms_thesis.pdf %}<a class="pdf" href="{{ site.data.homepage.research.ms_thesis.pdf | escape }}">PDF</a>{% else %}PDF forthcoming{% endif %} · Video forthcoming</small>
+  <li id="ms-thesis" tabindex="-1"><span class="reference">{{ site.data.homepage.research.ms_thesis.authors | escape | replace: "Pulak Mehrotra", "<strong>Pulak Mehrotra</strong>" }}, <cite>{{ site.data.homepage.research.ms_thesis.title | escape }}</cite></span> <small>{% if site.data.homepage.research.ms_thesis.pdf != "" and site.data.homepage.research.ms_thesis.pdf %}<a class="pdf" href="{{ site.data.homepage.research.ms_thesis.pdf | escape }}">PDF</a>{% else %}PDF forthcoming{% endif %}{% if site.data.homepage.research.ms_thesis.site %} · <a class="pdf" href="{{ site.data.homepage.research.ms_thesis.site | escape }}">Project page</a>{% endif %} · Video forthcoming</small>
     <details><summary>About this work</summary><p>{{ site.data.homepage.research.ms_thesis.description | escape }}</p></details>
   </li>
   <li id="fence" tabindex="-1"><span class="reference">{% assign fence_authors = site.data.homepage.research.fence.authors | escape %}{{ fence_authors | replace: "Vahab Jabrayilov,", "Vahab Jabrayilov<sup>*</sup>," | replace: "Pulak Mehrotra,", "<strong>Pulak Mehrotra<sup>*</sup></strong>," }}<cite>{{ site.data.homepage.research.fence.title | escape }}</cite>{{ site.data.homepage.research.fence.venue | escape }}</span> <small>* Shared first authorship · {% if site.data.homepage.research.fence.pdf != "" and site.data.homepage.research.fence.pdf %}<a class="pdf" href="{{ site.data.homepage.research.fence.pdf | escape }}">PDF</a>{% else %}PDF forthcoming{% endif %}</small>

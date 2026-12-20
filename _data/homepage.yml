@@ -30,6 +30,7 @@ research:
     authors: "Pulak Mehrotra"
     description: "I ask where AI inference on satellites and robots misses its deadlines. I built a deadline harness where the simulator keeps running in real time and latency is measured instead of assumed. With two other models sharing a satellite's Jetson, every frame misses a 3-second deadline, whether the GPU is time-sliced or partitioned."
     pdf: ""
+    site: "/latency-bound-inf/"
 
   fence:
     title: "Fence: Safe Dynamic Spatial Sharing for GPUs"
